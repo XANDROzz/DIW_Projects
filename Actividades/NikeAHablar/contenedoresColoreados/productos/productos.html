@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NikeAHablar - Productos</title>
+    <link rel="stylesheet" href="productos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+    />
+  </head>
+  <body>
+    <div class="envoltura-pagina">
+      <aside class="barra-lateral">
+        <div class="logo-lateral">
+          <i class="fa-solid fa-check"></i>
+        </div>
+
+        <select>
+          <option>Novedades</option>
+          <option>Top Ventas</option>
+          <option>Clásicos</option>
+        </select>
+
+        <div class="slider-precio-box">
+          <div class="etiquetas-precio">
+            <span>0€</span>
+            <span>250€</span>
+          </div>
+          <input type="range" min="0" max="250" value="125" />
+        </div>
+
+        <div class="botones-filtro">
+          <button type="button" class="btn-filtro">Hombre</button>
+          <button type="button" class="btn-filtro">Mujer</button>
+        </div>
+
+        <select>
+          <option>Todos</option>
+          <option>Adultos</option>
+          <option>peques</option>
+        </select>
+
+        <div class="inputs-filtro">
+          <input type="text" placeholder="Largo del pie (cm)" />
+          <input type="text" placeholder="Ancho del pie (cm)" />
+        </div>
+
+        <p class="texto-lateral">
+          Estos filtros son orientativos y deben tomarse como tal
+        </p>
+      </aside>
+
+      <div class="columna-derecha">
+        <header id="cabecera-principal">
+          <div class="cabecera-contenido">
+            <h1 class="title">NikeAHablar</h1>
+            <nav class="menu-navegacion">
+              <ul>
+                <li><a href="">Inicio</a></li>
+                <li><a href="">Carrito</a></li>
+                <li><a href="">Iniciar sesión</a></li>
+              </ul>
+            </nav>
+          </div>
+        </header>
+
+        <main id="contenido-principal">
+          <section class="banner-categoria">
+            <div class="banner-icono">
+              <i class="fa-regular fa-image"></i>
+            </div>
+            <div class="banner-pie">
+              <p>Hecha un vistazo a nuestra próxima colección de zapatillas</p>
+              <button type="button" class="btn-categoria">Calzado</button>
+            </div>
+          </section>
+
+          <section class="grid-productos">
+            <div class="card-producto">
+              <div class="caja-producto">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <p>Zapatilla A</p>
+            </div>
+
+            <div class="card-producto">
+              <div class="caja-producto">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <p>Zapatilla B</p>
+            </div>
+
+            <div class="card-producto">
+              <div class="caja-producto">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <p>Zapatilla C</p>
+            </div>
+
+            <div class="card-producto">
+              <div class="caja-producto">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <p>Zapatilla D</p>
+            </div>
+
+            <div class="card-producto">
+              <div class="caja-producto">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <p>Zapatilla E</p>
+            </div>
+
+            <div class="card-producto">
+              <div class="caja-producto">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+              <p>Zapatilla F</p>
+            </div>
+          </section>
+
+          <hr class="linea-separadora" />
+        </main>
+      </div>
+    </div>
+
+    <footer class="pie-principal">
+      <div class="pie-contenido">
+        <p>NikeAHablar</p>
+        <p>Pie de página</p>
+      </div>
+    </footer>
+  </body>
+</html>
